@@ -41,7 +41,7 @@ The baked sound fcurve will manipulate your object between 0 and 1, so when ther
 To change this, you have to add a fcurve modifier to your object BEFORE you apply the addon
 [[images/02.gif]]
 
-
+If you have an object with a emission material, you also can adjust the strength of the light
 [[images/03.gif]]
 
 [[images/04.gif]]
