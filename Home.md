@@ -51,4 +51,4 @@ Create a mesh (meshes and surfaces are allowed)
 
 [[images/09.gif]]
 
-[[images/08.png]]
+[[images/10.png]]
