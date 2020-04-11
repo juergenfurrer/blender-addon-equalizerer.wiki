@@ -18,5 +18,21 @@ The main problem with sound baking is, there are limited possibilities for other
 
 If you like to have more movement in your scene you might want to add a modifier to your source-object first...
 
-## How to
+## How to use this plugin
 
+### Install
+First you have to install the addon.
+Like any other Addon you have to do the following:
+1. Download th ZIP
+2. Open Blender
+3. Menu Edit -> Preferences...
+4. Go to Add-ons
+5. Click Install
+6. Chose the ZIP
+7. Check the Checkbox to enable the Addon
+
+### Use the Addon
+Create a mesh (meshes and surfaces are allowed)
+[[images/01.png]]
+
+[[images/02.mp4]]
