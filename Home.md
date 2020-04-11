@@ -37,7 +37,7 @@ Create a mesh (meshes and surfaces are allowed)
 [[images/01.png]]
 
 Change your object to the max size, when the sound is at 100%
-The baked sound fcurve will manipulate your object between 0 and 1, so when there is no sound, the object will have the size 0!
+The baked sound fcurve will manipulate your object between 0 and 1, so when there is no sound, the object will have the size 0! After resizing your mesh, don't forget to apply the size to it...
 To change this, you have to add a fcurve modifier to your object BEFORE you apply the addon.
 [[images/02.gif]]
 
@@ -56,22 +56,37 @@ Start the Equalizerer addon, by selecting Object -> Equalizerer in the 3D-View
 [[images/06.png]]
 
 #### Frequency Start
+Sets the start frequency
 
 #### Frequency End
+Defines the end frequency
 
 #### Bar Fraction
+This defines the size of every bar, it will be calculated like so:
+previous-frequency-difference * 2 + previous-frequency-difference * fraction
+Smaller values will last in a smaller bar count...
 
 #### Bars Offset
+This defines how big the distance is between every bar, "1" means "distance is equal the size", so every bar will be next to each other.
 
 #### Row Count
+This defines how many rows you like to have in your equalizer.
+Be aware, with this number, it's getting time consuming if you put great values here (it will multiply by the bars-count...)
 
 #### Row offset in frames
+With this value you set the frame count every row will be behind the first row.
+Frames are the only possibility to set the start of the baking, so if you like to have closer values, you have to change the fps of your video (eg 60fps)
 
-#### Bars Offset
+#### Rows Offset
+Same as "Bar Offset", it defines the distance between every row
 
 #### Sound sequence
+This dropdown shows every sound sequence available in the Video Editor
 
 #### Bake sound
+This checkbox will start the baking, this can take some times, so be aware, the sound will be baked this often:
+"count of animations on the source object" x "bars count" x "rows count"
+So take a coffee and click that button...
 
 [[images/07.png]]
 
