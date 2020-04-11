@@ -49,9 +49,29 @@ If you have multiple sound-sequences added, you can select the desired sequence 
 The offset of the sound-sequence will be baked to the animation.
 [[images/04.gif]]
 
+Start the Equalizerer addon, by selecting Object -> Equalizerer in the 3D-View
 [[images/05.png]]
 
+### Settings
 [[images/06.png]]
+
+#### Frequency Start
+
+#### Frequency End
+
+#### Bar Fraction
+
+#### Bars Offset
+
+#### Row Count
+
+#### Row offset in frames
+
+#### Bars Offset
+
+#### Sound sequence
+
+#### Bake sound
 
 [[images/07.png]]
 
