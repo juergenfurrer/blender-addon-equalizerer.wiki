@@ -35,4 +35,4 @@ Like any other Addon you have to do the following:
 Create a mesh (meshes and surfaces are allowed)
 [[images/01.png]]
 
-[[images/02.MP4]]
+[[images/02.mp4]]
