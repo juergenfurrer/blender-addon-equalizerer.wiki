@@ -18,3 +18,5 @@ The main problem with sound baking is, there are limited possibilities for other
 
 If you like to have more movement in your scene you might want to add a modifier to your source-object first...
 
+## How to
+
