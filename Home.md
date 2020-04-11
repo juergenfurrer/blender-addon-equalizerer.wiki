@@ -22,8 +22,8 @@ If you like to have more movement in your scene you might want to add a modifier
 
 ### Install
 First you have to install the addon.
-Like any other Addon you have to do the following:
-1. Download th ZIP
+Like any other addon you have to do the following:
+1. Download the ZIP
 2. Open Blender
 3. Menu Edit -> Preferences...
 4. Go to Add-ons
@@ -31,11 +31,16 @@ Like any other Addon you have to do the following:
 6. Chose the ZIP
 7. Check the Checkbox to enable the Addon
 
-### Use the Addon
+### Use the addon
+
 Create a mesh (meshes and surfaces are allowed)
 [[images/01.png]]
 
+Change your object to the max size, when the sound is at 100%
+The baked sound fcurve will manipulate your object between 0 and 1, so when there is no sound, the object will have the size 0!
+To change this, you have to add a fcurve modifier to your object BEFORE you apply the addon
 [[images/02.gif]]
+
 
 [[images/03.gif]]
 
