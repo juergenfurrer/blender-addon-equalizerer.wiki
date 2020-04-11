@@ -90,8 +90,11 @@ So take a coffee and click that button...
 
 [[images/07.png]]
 
+The source object will remain unchanged, so you have to hide it or delete it.
 [[images/08.png]]
 
+Here you see the animation result
 [[images/09.gif]]
 
+This shows the result for the material
 [[images/10.png]]
