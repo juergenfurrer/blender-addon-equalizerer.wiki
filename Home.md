@@ -38,12 +38,15 @@ Create a mesh (meshes and surfaces are allowed)
 
 Change your object to the max size, when the sound is at 100%
 The baked sound fcurve will manipulate your object between 0 and 1, so when there is no sound, the object will have the size 0!
-To change this, you have to add a fcurve modifier to your object BEFORE you apply the addon
+To change this, you have to add a fcurve modifier to your object BEFORE you apply the addon.
 [[images/02.gif]]
 
-If you have an object with a emission material, you also can adjust the strength of the light
+If you have an object with a emission material, you also can adjust the strength of the light.
 [[images/03.gif]]
 
+Add the sound you like to process to the Video Editor of Blender.
+If you have multiple sound-sequences added, you can select the desired sequence from the dropdown.
+The offset of the sound-sequence will be baked to the animation.
 [[images/04.gif]]
 
 [[images/05.png]]
