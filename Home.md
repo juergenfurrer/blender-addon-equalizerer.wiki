@@ -35,4 +35,20 @@ Like any other Addon you have to do the following:
 Create a mesh (meshes and surfaces are allowed)
 [[images/01.png]]
 
-[[images/02.mp4]]
+[[images/02.gif]]
+
+[[images/03.gif]]
+
+[[images/04.gif]]
+
+[[images/05.png]]
+
+[[images/06.png]]
+
+[[images/07.png]]
+
+[[images/08.png]]
+
+[[images/09.gif]]
+
+[[images/08.png]]
