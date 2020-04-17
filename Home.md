@@ -63,7 +63,7 @@ Defines the end frequency
 
 #### Bar Fraction
 This defines the size of every bar, it will be calculated like so:
-previous-frequency-difference * 2 + previous-frequency-difference * fraction
+previous-frequency-difference + previous-frequency-difference * fraction
 Smaller values will last in a smaller bar count...
 
 #### Bars Offset
