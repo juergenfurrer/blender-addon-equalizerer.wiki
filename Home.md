@@ -1,7 +1,7 @@
 # Welcome to the blender-addon-equalizerer wiki!
 
 ## General
-This simple Bender-Addon will transform a mesh into a 3D Equalizer.
+This simple Blender-Addon will transform a mesh into a 3D Equalizer.
 It will bake different frequancy-ranges to copies of the source mesh.
 
 For a better result you might want to use rows.
